@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  </head>
+
+  <body>
+    
+   <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="title">
+        <h1 class="products-title">Our Products</h1>
+        <button id="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </button>
+    </div>
+
+    <div class="products">
+        
+        <div class="product">
+            <img src="images/img (1).png" alt="SkinMedica HA5">
+            <h3 class="product-name">SkinMedica HA<sup>5</sup> Rejuvenating Hydrator</h3>
+            <p class="using">Facial Hydrator: A rejuvenating product, likely rich in hyaluronic acid (HA), to provide deep and lasting hydration.</p>
+            <h3 id="price">$120.00</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+
+        <div class="product">
+            <img src="images/img (2).png" alt="Bio-Collagen Mask">
+            <h3 class="product-name">Bio-Collagen & Seaweed Mask (Based on text on the lid)</h3>
+            <p class="using">Face Mask: To potentially firm, hydrate, and refresh the skin using collagen and seaweed extracts.</p>
+            <h3 id="price">$35.00</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+        
+        <div class="product">
+            <img src="images/img (3).png" alt="Aloe Vera Cream">
+            <h3 class="product-name">Naturalel Aloe Vera Crema Hidratante Multiacción (Aloe Vera Multi-Action Hydrating Cream)</h3>
+            <p class="using">Face and Body Cream: For deep hydration and soothing of skin.</p>
+            <h3 id="price">$12.50</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+
+        <div class="product">
+            <img src="images/img (4).png" alt="EXIMIA Age Power">
+            <h3 class="product-name">EXIMIA Age Power Doses</h3>
+            <p class="using">Facial Serum/Dose: A concentrated treatment, likely for anti-aging and skin rejuvenation.</p>
+            <h3 id="price">$55.00</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+        
+        <div class="product">
+            <img src="images/img (5).png" alt="BIOTHERM Skin Oxygen">
+            <h3 class="product-name">BIOTHERM Skin Oxygen Strengthening Concentrate (Antioxidant serum visible urban damage repair)</h3>
+            <p class="using">Facial Serum: An antioxidant serum designed to strengthen the skin and repair visible damage from urban pollution.</p>
+            <h3 id="price">$65.00</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+
+        <div class="product">
+            <img src="images/img (6).png" alt="UNEX Argan Oil">
+            <h3 class="product-name">UNEX Argan Oil</h3>
+            <p class="using">Hair/Skin Oil: Pure Argan oil used for moisturizing, conditioning, and adding shine to hair or skin.</p>
+            <h3 id="price">$20.00</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+
+        <div class="product">
+            <img src="images/img (7).png" alt="Mary Kay Repair">
+            <h3 class="product-name">Mary Kay TimeWise Repair Volu-Firm Lifting Serum & Deep Wrinkle Filler</h3>
+            <p class="using">Anti-Aging Set: The serum is for lifting and firming, and the filler targets deep wrinkles.</p>
+            <h3 id="price">$75.00</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+
+        <div class="product">
+            <img src="images/img (9).png" alt="GPS Beauty Serum">
+            <h3 class="product-name">GPS Beauty Pro-Care Restore Look Serum Multitasking</h3>
+            <p class="using">Facial/Eye/Expression Line Serum: A multitasking serum to restore the look of the face, eye contour, and expression lines.</p>
+            <h3 id="price">$45.00</h3>
+            <button class="buy-btn"> Buy Now! </button>
+        </div>
+        
+    </div>
+
+    <div id="cart-container" class="hidden">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <h3 id="total-price">Total: $0.00</h3>
+        <button id="close-cart">Close</button>
+    </div>
+
+    <div id="toast-notification" class="hidden">
+        <i class="fa-solid fa-circle-check"></i> 
+        <span id="toast-message"></span>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

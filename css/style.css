@@ -1,0 +1,224 @@
+:root {
+    --primary-color-dark: #2C3E50;
+    --secondary-color: #7F8C8D;
+    --accent-color: #B77466;
+    --buy-button-hover: #E2B59A;
+    --primary-background: #F9F9F9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.products-title {
+    font-size: 2.5em; 
+    color: var(--primary-color-dark);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#cart-btn {
+    border: none;
+    background: none;
+    font-size: 2em; 
+    color: var(--primary-color-dark);
+    cursor: pointer;
+    position: relative;
+}
+
+#cart-btn:hover {
+    color: var(--accent-color);
+}
+
+#cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.5em; 
+    line-height: 1.2;
+    min-width: 18px;
+    text-align: center;
+}
+
+.products {
+    margin: 40px auto;
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.product {
+    border-radius: 10px;
+    background-color: var(--primary-background);
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    min-height: 550px;
+    align-items: center;
+    transition: transform 0.3s;
+}
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.product img {
+    max-width: 100%;
+    height: 250px; 
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-name {
+    font-size: 1.1em;
+    color: var(--primary-color-dark);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.using {
+    font-size: 0.9em;
+    color: var(--secondary-color);
+    flex-grow: 1;
+    margin-bottom: 15px;
+}
+
+#price {
+    padding: 10px;
+    color: var(--primary-color-dark);
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.buy-btn {
+    margin-top: 15px;
+    width: 70%;
+    height: 40px;
+    border-radius: 5px;
+    background-color: var(--accent-color);
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer; 
+    color: white;
+    transition: background-color 0.3s;
+}
+.buy-btn:hover {
+    background-color: var(--buy-button-hover);
+    color: var(--primary-color-dark);
+}
+
+#cart-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border: 3px solid var(--primary-color-dark);
+    border-radius: 10px;
+    padding: 25px;
+    width: 350px;
+    z-index: 1000;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#cart-container h2 {
+    color: var(--primary-color-dark);
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid var(--buy-button-hover);
+    padding-bottom: 10px;
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#cart-items li {
+    padding: 8px 0;
+    color: var(--primary-color-dark);
+    font-size: 0.95em;
+    border-bottom: 1px dotted var(--secondary-color);
+}
+
+#total-price {
+    font-weight: 700;
+    font-size: 1.2em;
+    color: var(--accent-color);
+    padding-top: 10px;
+    border-top: 2px solid var(--buy-button-hover);
+}
+
+#close-cart {
+    background-color: var(--primary-color-dark);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+#close-cart:hover {
+    background-color: var(--secondary-color);
+}
+
+.hidden {
+    display: none;
+}
+
+#toast-notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+    transform: translateY(-50px);
+}
+
+#toast-notification i {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+#toast-notification.show {
+    opacity: 1;
+    transform: translateY(0);
+}
